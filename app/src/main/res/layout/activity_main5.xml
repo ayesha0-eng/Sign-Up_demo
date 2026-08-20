@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity5">
+    <LinearLayout
+        android:id="@+id/linear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+
+        >
+        <ImageView
+            android:id="@+id/arrow"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/backarrow"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Checkout"
+            android:textSize="30sp"
+            android:layout_marginStart="90dp"
+            android:textStyle="italic"/>
+    </LinearLayout>
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+       android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="20dp"
+        android:drawableStart="@drawable/naam"
+        android:drawablePadding="12dp"
+        android:hint="Name"
+        android:drawableTint="#757575"
+        android:paddingStart="10dp"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:hint="Email address"
+        android:paddingStart="10dp"
+        android:drawablePadding="12dp"
+        android:drawableStart="@drawable/address"
+        android:textSize="25sp"
+        android:drawableTint="#757575"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+         />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:hint="Phone number"
+        android:paddingStart="10dp"
+        android:drawablePadding="12dp"
+        android:drawableTint="#757575"
+        android:drawableStart="@drawable/call"
+        android:textSize="25sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:hint="address"
+        android:paddingStart="10dp"
+        android:drawablePadding="12dp"
+        android:drawableStart="@drawable/calls"
+        android:textSize="25sp"
+        android:drawableTint="#757575"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:hint="Zip code"
+        android:paddingStart="10dp"
+        android:drawablePadding="12dp"
+        android:drawableStart="@drawable/zips"
+        android:textSize="25sp"
+        android:drawableTint="#757575"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:hint="City"
+        android:paddingStart="10dp"
+        android:drawablePadding="12dp"
+        android:drawableTint="#757575"
+        android:drawableStart="@drawable/citys"
+        android:textSize="25sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="16dp"
+        android:hint="Country"
+        android:paddingStart="10dp"
+        android:drawablePadding="12dp"
+        android:drawableStart="@drawable/countrys"
+        android:textSize="25sp"
+        android:drawableTint="#757575"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="20dp"
+        android:padding="12dp"
+        android:backgroundTint="#43A047"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:text="Next"
+        android:textSize="20sp"/>
+
+
+
+
+</LinearLayout>

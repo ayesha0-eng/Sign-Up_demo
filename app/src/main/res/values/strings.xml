@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Login page</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login_in">login In</string>
+    <string name="do_not_have_account_sign_in">Do not have account? Sign In</string>
+    <string name="login">Login</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="name">Name</string>
+    <string name="emails">Email</string>
+    <string name="Password">password</string>
+    <string name="confirmpassword">Confirmpassword</string>
+    <string name="sign_in">Sign In</string>
+    <string name="do_you_have_account_sign_up">Do you have account?sign Up</string>
+    <string name="back">Back</string>
+    <string name="sign_up">Sign Up</string>
+</resources>
